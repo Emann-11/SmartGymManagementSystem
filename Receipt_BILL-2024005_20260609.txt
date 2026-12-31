@@ -1,0 +1,15 @@
+
+╔══════════════════════════════════════════════════════════╗
+║              SMART GYM MANAGEMENT SYSTEM                ║
+║                   PAYMENT RECEIPT                       ║
+╠══════════════════════════════════════════════════════════╣
+║ Bill Number: BILL-2024007                            ║
+║ Member Name: Hussain Ali                             ║
+║ Amount: Rs. 5000.00                              ║
+║ Payment Date: 7/16/2026                           ║
+║ Plan Duration: 1 months                           ║
+║ Payment Method: Online                           ║
+╠══════════════════════════════════════════════════════════╣
+║                   THANK YOU FOR CHOOSING US!             ║
+║              Stay Healthy, Stay Strong!                 ║
+╚══════════════════════════════════════════════════════════╝
